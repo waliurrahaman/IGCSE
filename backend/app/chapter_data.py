@@ -1,0 +1,222 @@
+CHAPTERS = {
+    "Chapter 1 - Data Representation": {
+        "keywords": [
+            "binary", "denary", "decimal", "hexadecimal", "number system", "base 2", "base 10", "base 16", "bit", "byte", "nibble",
+            "overflow", "underflow", "two's complement", "ones complement", "sign and magnitude", "ascii", "unicode", "character set", "bitmap", "pixel",
+            "resolution", "colour depth", "color depth", "file size", "sound", "sampling", "sample rate", "compression",
+            "lossy", "lossless", "run length encoding", "RLE", "binary coded decimal", "BCD",
+            "binary addition", "binary subtraction", "logical shift", "logical left shift", "logical right shift",
+            "sign bit", "MSB", "LSB", "8-bit", "16-bit", "32-bit", "place value", "conversion",
+            "memory address", "machine code", "assembly language", "colour code", "MAC address",
+            "digital display", "clock", "calculator", "meter", "financial system", "commercial system",
+            "input device", "early computer", "embedded system", "character encoding", "text representation",
+            "image representation", "sound representation", "instruction representation", "storage unit",
+            "kilobyte", "megabyte", "gigabyte", "terabyte", "kibi", "mebi", "gibi", "tebi",
+            "analogue", "digital", "amplitude", "frequency", "quantisation", "quantization", "nyquist",
+            "sample", "bit depth", "color depth", "rgb", "cmyk", "vector", "raster", "gif", "jpeg", "png",
+            "mp3", "wav", "midi", "audio", "video", "multimedia", "data types", "integer", "real",
+            "character", "string", "bytecode", "machine instruction", "binary fraction", "hex fraction",
+            "music", "song", "audio file", "sound file", "recording", "recorded sound", "convert to binary",
+            "microphone", "speaker", "sound editing", "music project", "input device for recording"
+        ],
+        "description": "Number systems, binary/hex, data storage, images, sound, compression.",
+        "answer_guidance": "For binary questions: Convert between number systems using place values. For addition/subtraction: Apply binary rules with carries. For shifts: Move bits left/right, fill with zeros. For sound: Explain sampling rate, bit depth, and file size calculations. For images: Describe resolution, colour depth, and file size relationships. For compression: Distinguish lossy (reduces quality) from lossless (perfect reconstruction)."
+    },
+    "Chapter 2 - Data Transmission": {
+        "keywords": [
+            "packet", "packets", "packet switching", "serial", "parallel", "simplex", "duplex", "half-duplex",
+            "full-duplex", "data transmission", "parity", "checksum", "check digit", "echo check",
+            "error detection", "error correction", "encryption", "symmetric", "asymmetric", "protocol", "header", "payload", "trailer",
+            "bit rate", "baud rate", "hopping", "reassembly", "data packet structure", "serial transmission",
+            "parallel transmission", "transmission method", "advantage", "disadvantage", "scenario",
+            "parity bit", "odd parity", "even parity", "parity check", "parity set", "odd", "even",
+            "checksum calculation", "CRC", "cyclic redundancy check",
+            "public key", "private key", "encryption key", "decryption", "cipher", "plaintext", "ciphertext",
+            "SSL", "TLS", "HTTPS", "secure socket", "handshake", "certificate authority", "digital signature",
+            "bandwidth", "latency", "throughput", "propagation delay", "transmission delay", "network topology",
+            "server", "client", "client-server", "error", "error occurs", "error detected", "corrupt data",
+            "data received", "data sent", "transmission", "send data", "receive data", "network error",
+            "acknowledgement", "timeout", "ARQ", "automatic repeat query", "parity check", "check sum",
+            "echo check", "echo", "acknowledgement system", "positive", "negative",
+            "data is correct", "data is sent", "data is received", "error detected", "error occurs during transmission",
+            "computer to server", "employee computer", "employee's computer",
+            "complete the statements", "use terms from the list", "only use each term once",
+            "acknowledgement", "automatic repeat query", "binary", "bit", "byte", "calculation",
+            "check digit", "checksum", "correct", "echo check", "error", "even", "incorrect",
+            "negative", "number", "odd", "positive", "timeout", "parity check", "set to be",
+            "parity is set", "parity is added", "make it match", "comparing the data sent to the data received",
+            "data sent to the receiving device", "receiving device", "back from the receiving device"
+        ],
+        "description": "Data packets, serial/parallel, simplex/duplex, error detection, encryption.",
+        "answer_guidance": "For error detection: Parity checks add a bit to make total odd/even. Checksums sum data values. Echo check sends data back for verification. For ARQ: Acknowledgements confirm receipt, timeouts trigger retransmission. For encryption: Symmetric uses one key, asymmetric uses public/private key pairs. For transmission modes: Simplex (one-way), half-duplex (alternating), full-duplex (simultaneous both ways)."
+    },
+    "Chapter 3 - Hardware": {
+        "keywords": [
+            "cpu", "central processing unit", "von neumann", "register", "accumulator", "program counter",
+            "memory address register", "memory data register", "current instruction register", "control unit",
+            "alu", "arithmetic logic unit", "fetch", "decode", "execute", "clock speed", "ghz", "core", "quad-core", "dual-core",
+            "instruction set", "ram", "rom", "secondary storage", "input device", "output device", "sensor",
+            "microprocessor", "embedded system", "nic", "mac address", "ip address", "router", "dhcp",
+            "network", "storage", "optical", "magnetic", "solid state", "cache", "cache size", "integrated circuit",
+            "fetch-decode-execute", "FDE", "bus", "data bus", "address bus", "control bus", "special purpose register",
+            "general purpose computer", "performance", "processing instruction", "processing data",
+            "motherboard", "chipset", "bios", "cmos", "northbridge", "southbridge", "PCI", "PCIe",
+            "USB", "hard drive", "SSD", "solid state drive", "flash memory", "optical drive", "keyboard", "mouse", "monitor",
+            "printer", "scanner", "microphone", "speaker", "camera", "touchscreen", "sensor data",
+            "actuator", "PLC", "microcontroller", "arduino", "raspberry pi", "iot", "internet of things",
+            "random access memory", "read only memory", "main memory", "primary storage", "secondary storage",
+            "partitioned section", "partition", "crash", "pages of data", "video editing", "editing video",
+            "company website", "company's website", "computer hardware", "hardware components",
+            "von neumann architecture", "computer architecture", "hardware component"
+        ],
+        "description": "CPU, architecture, memory, storage, input/output, sensors, embedded systems, networks.",
+        "answer_guidance": "For CPU components: ALU performs calculations, Control Unit manages instructions, Registers store temporary data. For FDE cycle: Fetch (get instruction), Decode (interpret), Execute (perform). For buses: Data bus transfers data, Address bus carries memory addresses, Control bus carries control signals. For storage: RAM (volatile, fast), ROM (non-volatile, stores BIOS), SSD (fast solid state), HDD (magnetic). For embedded systems: Microprocessor + sensor + actuator for specific tasks."
+    },
+    "Chapter 4 - Software": {
+        "keywords": [
+            "software", "system software", "application software", "operating system", "os", "interrupt",
+            "compiler", "interpreter", "assembler", "translator", "high-level language", "low-level language",
+            "machine code", "assembly language", "ide", "integrated development environment", "debugger",
+            "syntax error", "runtime error", "logic error", "editor", "pretty print", "utility software",
+            "user interface", "GUI", "command line", "memory management", "file management", "peripheral management",
+            "security", "interrupt handler", "interrupt service routine", "ISR", "running application",
+            "multitasking", "batch processing", "real-time processing", "transaction processing",
+            "kernel", "shell", "device driver", "firmware", "bootloader", "API", "library", "framework",
+            "open source", "proprietary", "freeware", "shareware", "license", "eula", "software update",
+            "patch", "version control", "git", "repository", "deployment", "installation", "configuration",
+            "windows", "linux", "macOS", "android", "iOS", "mobile app", "desktop app", "web app",
+            "handling interrupts", "role of operating system", "operating system function", "system function",
+            "interrupt handling", "computer has an operating system", "os function"
+        ],
+        "description": "System/application software, OS, translators, programming languages, IDEs.",
+        "answer_guidance": "For OS functions: Memory management (allocates/deallocates RAM), File management (creates/deletes files), Peripheral management (controls I/O devices), Security (user authentication). For translators: Compiler (translates entire program to machine code), Interpreter (translates line by line), Assembler (assembly to machine code). For interrupts: Signal to CPU to pause current task, handled by ISR (Interrupt Service Routine). For processing types: Multitasking (multiple tasks simultaneously), Batch (group processing), Real-time (immediate response)."
+    },
+    "Chapter 5 - Internet and Its Uses": {
+        "keywords": [
+            "internet", "world wide web", "www", "web browser", "search engine", "url", "https", "http",
+            "ssl", "tls", "certificate", "domain", "web server", "web page", "digital currency",
+            "cryptocurrency", "cyber security", "phishing", "malware", "firewall", "authentication",
+            "DNS", "domain name system", "IP address", "cookie", "session cookie", "persistent cookie",
+            "web page security", "SSL certificate", "HTTPS", "web page address", "URL structure",
+            "browser function", "display website", "store cookie", "bookmark", "auto-fill", "history",
+            "download file", "web server request", "web server response", "infrastructure", "blockchain",
+            "electronic payment", "online transaction", "HTML", "CSS", "JavaScript", "web development",
+            "client-side", "server-side", "database server", "proxy server", "load balancer", "CDN",
+            "cloud computing", "SaaS", "IaaS", "PaaS", "web hosting", "domain registrar", "ISP",
+            "broadband", "fiber optic", "DSL", "dial-up", "wireless", "Wi-Fi", "mobile data", "4G", "5G",
+            "uniform resource locator", "user types in the url", "website", "online company", "buy products",
+            "shopping cart", "items remain in cart", "close web browser", "persistent cookie", "session cookie",
+            "two-step verification", "access levels", "firewall", "spyware", "ddos", "distributed denial of service",
+            "proxy server", "web server safe", "login system", "more secure", "security method"
+        ],
+        "description": "Internet, WWW, URLs, HTTPS, web browsers, search engines, cybersecurity.",
+        "answer_guidance": "For cookies: Session cookies (deleted when browser closes), Persistent cookies (remain until expiry date). For security: SSL/TLS encrypts data in transit, Firewalls block unauthorized access, Two-step verification adds extra security layer. For DNS: Translates domain names to IP addresses. For URLs: Protocol://domain/path?query. For threats: Phishing (fake emails), Malware (malicious software), DDoS (overwhelming traffic). For web servers: Host websites, handle requests, serve content."
+    },
+    "Chapter 6 - Automated and Emerging Technologies": {
+        "keywords": [
+            "artificial intelligence", "ai", "machine learning", "expert system", "robotics", "robot",
+            "automated", "automation", "sensor feedback", "actuator", "neural network", "training data",
+            "classification", "prediction", "learn", "learning", "search engine uses ai", "sensor",
+            "microprocessor", "actuator", "industry", "transport", "agriculture", "weather", "gaming",
+            "lighting", "science", "advantage", "disadvantage", "automated system", "characteristic",
+            "general purpose computer", "embedded system", "deep learning", "supervised learning", "unsupervised",
+            "reinforcement learning", "neural network layers", "algorithm", "model", "training", "inference",
+            "robot arm", "autonomous vehicle", "self-driving", "smart home", "smart city", "IoT devices",
+            "computer vision", "natural language processing", "NLP", "speech recognition", "pattern recognition",
+            "weather station", "collect and analyse data", "weather data", "temperature sensor",
+            "temperature above 40", "alert", "employee", "weather office", "serial simplex",
+            "data is sent", "sensor data", "automated weather system", "machine learning capabilities",
+            "predict future weather", "branch of computer science", "neural network", "sensor feedback"
+        ],
+        "description": "AI, machine learning, robotics, automation and emerging technologies.",
+        "answer_guidance": "For automated systems: Sensor (detects input), Microprocessor (processes data), Actuator (performs action). For AI: Machine learning (learns from data), Neural networks (mimic brain), Expert systems (knowledge-based). For applications: Weather stations (collect data), Smart homes (automate tasks), Autonomous vehicles (self-driving). For ML types: Supervised (labeled training data), Unsupervised (finds patterns), Reinforcement (learns from rewards). For IoT: Internet-connected devices, sensors collect data, cloud processing."
+    },
+    "Chapter 7 - Algorithm Design and Problem Solving": {
+        "keywords": [
+            "algorithm", "pseudocode", "flowchart", "trace table", "decomposition", "abstraction",
+            "pattern recognition", "sequence", "selection", "iteration", "loop", "condition",
+            "PDLC", "program development life cycle", "analysis", "design", "coding", "testing",
+            "sub-system", "structure diagram", "standard method", "linear search", "bubble sort",
+            "totalling", "counting", "maximum", "minimum", "average", "validation", "verification",
+            "validation check", "verification check", "test data", "normal data", "abnormal data",
+            "extreme data", "boundary data", "debugging", "fix error", "writing algorithm",
+            "modifying algorithm", "amend algorithm", "characteristic", "purpose", "process",
+            "step-by-step", "subroutine", "function", "procedure", "top-down design", "bottom-up",
+            "merge sort", "quick sort", "insertion sort", "binary search", "sorting algorithm",
+            "search algorithm", "efficiency", "time complexity", "space complexity", "big O notation",
+            "dry run", "desk check", "algorithmic thinking", "computational thinking",
+            "store in array", "stored in array", "marks", "mark is", "mark is greater",
+            "mark is less", "input marks", "enter marks", "higher marks", "middle marks", "lower marks",
+            "allow marks to be entered", "should allow marks to be entered", "algorithm to divide", "three-digit numbers",
+            "hundreds tens and units", "pre-defined function", "identify errors", "suggest correction",
+            "four errors", "pseudocode errors", "errors in pseudocode",
+            "pseudocode should allow", "marks to be entered into the algorithm",
+            "if the mark is 80 or greater", "stored in an array for higher marks",
+            "if the mark is less than 80", "greater than or equal to 50",
+            "stored in an array for middle marks", "remaining marks", "stored in an array for lower marks",
+            "results from the algorithm", "displayed at the end", "500 marks to be entered",
+            "this pseudocode should allow 500 marks", "marks to be entered into the algorithm",
+            "if the mark is 80", "if the mark is less than 80", "greater than or equal to 50 it is stored",
+            "the remaining marks are stored", "results from the algorithm are displayed",
+            "this pseudocode should allow 500 marks to be entered into the algorithm",
+            "if the mark is 80 or greater it is stored in an array for higher marks",
+            "if the mark is less than 80 but greater than or equal to 50 it is stored in an array for middle marks",
+            "the remaining marks are stored in an array for lower marks",
+            "the results from the algorithm are displayed at the end",
+            "flowchart represents", "divide three-digit numbers", "hundreds tens units"
+        ],
+        "description": "Algorithms, pseudocode, flowcharts, trace tables, problem solving.",
+        "answer_guidance": "For PDLC: Analysis (understand problem), Design (plan solution), Coding (write code), Testing (verify). For algorithms: Sequence (step-by-step), Selection (if/else), Iteration (loops). For flowcharts: Start/End (oval), Process (rectangle), Decision (diamond), Input/Output (parallelogram). For test data: Normal (valid), Abnormal (invalid), Extreme (boundary), Boundary (edge cases). For sorting: Bubble sort (compare adjacent), Linear search (sequential), Binary search (divide and conquer)."
+    },
+    "Chapter 8 - Programming": {
+        "keywords": [
+            "program", "variable", "constant", "array", "procedure", "function", "parameter", "string",
+            "integer", "real", "boolean", "assignment", "input", "output", "validation", "verification",
+            "data type", "selection", "iteration", "operator", "nested statement", "nested if", "nested loop",
+            "subroutine", "library routine", "built-in function", "standard function", "programming concept",
+            "declare variable", "initialize variable", "pass by value",
+            "pass by reference", "global variable", "local variable", "scope", "return value", "call procedure",
+            "call function", "main program", "indentation", "syntax", "programming language",
+            "python", "java", "C", "C++", "visual basic", "pascal", "code", "source code", "compile",
+            "interpret", "execute", "runtime", "debug", "breakpoint", "step through", "watch variable",
+            "data structure", "list", "stack", "queue", "tree", "graph", "linked list", "hash table",
+            "object-oriented", "class", "object", "inheritance", "polymorphism", "encapsulation",
+            "identifiers", "identifier", "meaningful names", "naming convention", "naming conventions"
+        ],
+        "description": "Programming concepts, data types, variables, arrays, functions and procedures.",
+        "answer_guidance": "For data types: Integer (whole numbers), Real (decimal), String (text), Boolean (true/false). For variables: Declare (name and type), Initialize (assign value), Scope (local vs global). For arrays: Index (position), Element (value), Zero-indexed (starts at 0). For parameters: Pass by value (copy), Pass by reference (original). For control structures: Selection (IF/ELSE), Iteration (FOR/WHILE loops). For subroutines: Procedure (no return), Function (returns value)."
+    },
+    "Chapter 9 - Databases": {
+        "keywords": [
+            "database", "table", "record", "field", "primary key", "foreign key", "sql", "query",
+            "relationship", "validation rule", "form", "report", "single-table database",
+            "why use database", "alphanumeric", "character", "unique field", "natural unique field",
+            "structured query language", "SELECT", "FROM", "WHERE", "AND", "OR", "ORDER BY", "ASC",
+            "DESC", "COUNT", "SUM", "SQL query", "SQL output", "viewing column", "filtering row",
+            "sorting output", "database component", "database structure", "suitable primary key",
+            "relational database", "flat file", "entity-relationship", "ER diagram", "one-to-one",
+            "one-to-many", "many-to-many", "normalization", "first normal form", "second normal form",
+            "third normal form", "INSERT", "UPDATE", "DELETE", "CREATE", "ALTER", "DROP",
+            "database management system", "DBMS", "MySQL", "PostgreSQL", "SQLite", "Oracle",
+            "assessment", "assess", "candidates", "subject", "subjects", "fewer than 150 candidates",
+            "query-by-example", "QBE", "grid", "output the subjects"
+        ],
+        "description": "Databases, tables, records, keys, relationships, SQL.",
+        "answer_guidance": "For database structure: Table (collection of records), Record (row of data), Field (column). For keys: Primary key (unique identifier), Foreign key (links to other tables). For SQL: SELECT (retrieve), INSERT (add), UPDATE (modify), DELETE (remove), WHERE (filter), ORDER BY (sort). For relationships: One-to-one (1:1), One-to-many (1:N), Many-to-many (M:N). For normalization: Remove redundancy, ensure data integrity."
+    },
+    "Chapter 10 - Boolean Logic": {
+        "keywords": [
+            "boolean", "logic gate", "and gate", "or gate", "not gate", "nand", "nor", "xor",
+            "truth table", "logic circuit", "logic expression", "logic diagram", "input", "output",
+            "NOT gate", "AND gate", "OR gate", "NAND gate", "NOR gate", "XOR gate", "standard logic gate",
+            "read logic circuit", "draw logic circuit", "logic expression to circuit", "circuit to expression",
+            "helping column", "input combination", "final output", "step-by-step", "small step",
+            "double-check", "common mistake", "logic operation", "boolean algebra", "proposition",
+            "logic variable", "logic constant", "true", "false", "0", "1", "binary logic", "digital logic",
+            "combinational logic", "sequential logic", "flip-flop", "latch", "adder", "subtractor",
+            "multiplexer", "demultiplexer", "encoder", "decoder", "Karnaugh map", "K-map", "simplification"
+        ],
+        "description": "Boolean logic, gates, truth tables and logic circuits.",
+        "answer_guidance": "For logic gates: AND (output 1 only if all inputs 1), OR (output 1 if any input 1), NOT (inverts input), NAND (AND + NOT), NOR (OR + NOT), XOR (output 1 if inputs differ). For truth tables: List all input combinations, calculate outputs. For circuits: Read from inputs to outputs, use truth tables. For simplification: Boolean algebra rules, Karnaugh maps. For expressions: Use symbols (AND=·, OR=+, NOT=¯, XOR=⊕)."
+    }
+}
